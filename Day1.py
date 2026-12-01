@@ -18,7 +18,7 @@ ls = list(freqs.items())
 ls.sort(key=lambda i: (i[1], i[0]))
 
 # part 1
-last =ls[-1][0] * ls[-2][0] * ls[-3][0]
+last = ls[-1][0] * ls[-2][0] * ls[-3][0]
 print(last)
 
 # part 2
